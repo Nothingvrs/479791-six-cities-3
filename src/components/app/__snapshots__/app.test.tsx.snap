@@ -81,12 +81,12 @@ exports[`App successfully rendered 1`] = `
                 >
                   <LinkAnchor
                     className="header__nav-link header__nav-link--profile"
-                    href="/login"
+                    href="#/login"
                     navigate={[Function]}
                   >
                     <a
                       className="header__nav-link header__nav-link--profile"
-                      href="/login"
+                      href="#/login"
                       onClick={[Function]}
                     >
                       <div
@@ -374,11 +374,11 @@ exports[`App successfully rendered 1`] = `
                           to="/login"
                         >
                           <LinkAnchor
-                            href="/login"
+                            href="#/login"
                             navigate={[Function]}
                           >
                             <a
-                              href="/login"
+                              href="#/login"
                               onClick={[Function]}
                             >
                               <button
@@ -437,12 +437,12 @@ exports[`App successfully rendered 1`] = `
                         >
                           <LinkAnchor
                             data-test="test-header-click"
-                            href="/offer/0"
+                            href="#/offer/0"
                             navigate={[Function]}
                           >
                             <a
                               data-test="test-header-click"
-                              href="/offer/0"
+                              href="#/offer/0"
                               onClick={[Function]}
                             >
                               Beautiful & luxurious apartment at great location
@@ -579,11 +579,11 @@ exports[`App successfully rendered 1`] = `
                           to="/login"
                         >
                           <LinkAnchor
-                            href="/login"
+                            href="#/login"
                             navigate={[Function]}
                           >
                             <a
-                              href="/login"
+                              href="#/login"
                               onClick={[Function]}
                             >
                               <button
@@ -642,12 +642,12 @@ exports[`App successfully rendered 1`] = `
                         >
                           <LinkAnchor
                             data-test="test-header-click"
-                            href="/offer/1"
+                            href="#/offer/1"
                             navigate={[Function]}
                           >
                             <a
                               data-test="test-header-click"
-                              href="/offer/1"
+                              href="#/offer/1"
                               onClick={[Function]}
                             >
                               Wood and stone place
@@ -799,11 +799,11 @@ exports[`App successfully rendered 1`] = `
                           to="/login"
                         >
                           <LinkAnchor
-                            href="/login"
+                            href="#/login"
                             navigate={[Function]}
                           >
                             <a
-                              href="/login"
+                              href="#/login"
                               onClick={[Function]}
                             >
                               <button
@@ -862,12 +862,12 @@ exports[`App successfully rendered 1`] = `
                         >
                           <LinkAnchor
                             data-test="test-header-click"
-                            href="/offer/2"
+                            href="#/offer/2"
                             navigate={[Function]}
                           >
                             <a
                               data-test="test-header-click"
-                              href="/offer/2"
+                              href="#/offer/2"
                               onClick={[Function]}
                             >
                               Canal View Prinsengracht
@@ -1020,11 +1020,11 @@ exports[`App successfully rendered 1`] = `
                           to="/login"
                         >
                           <LinkAnchor
-                            href="/login"
+                            href="#/login"
                             navigate={[Function]}
                           >
                             <a
-                              href="/login"
+                              href="#/login"
                               onClick={[Function]}
                             >
                               <button
@@ -1083,12 +1083,12 @@ exports[`App successfully rendered 1`] = `
                         >
                           <LinkAnchor
                             data-test="test-header-click"
-                            href="/offer/3"
+                            href="#/offer/3"
                             navigate={[Function]}
                           >
                             <a
                               data-test="test-header-click"
-                              href="/offer/3"
+                              href="#/offer/3"
                               onClick={[Function]}
                             >
                               Nice, cozy, warm big bed apartment

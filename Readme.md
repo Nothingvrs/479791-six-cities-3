@@ -1,52 +1,64 @@
-# Личный проект «Шесть городов» [![Build status][travis-image]][travis-url]
+# Six Cities — сервис поиска жилья
 
-* Студент: [Роман Верещагин](https://up.htmlacademy.ru/react/3/user/479791).
-* Наставник: `Богдан Волик`.
+SPA для поиска жилья в аренду в шести городах Европы: карта с метками, фильтры и сортировка, страницы объявлений с отзывами и избранное.
 
----
+**Демо:** <https://nothingvrs.github.io/479791-six-cities-3/>
 
-_Не удаляйте и не изменяйте папки и файлы:_
-_`.editorconfig`, `.gitattributes`, `.gitignore`, `.travis.yml`, `package.json`._
+| Главная | Объявление | Вход |
+| --- | --- | --- |
+| ![Главная](screenshots/main.png) | ![Объявление](screenshots/offer.png) | ![Вход](screenshots/login.png) |
 
----
+## Стек
 
-### Памятка
+- TypeScript, React 16
+- Redux, redux-thunk, reselect
+- React Router 5 (HashRouter — работает на статическом хостинге без настройки сервера)
+- Leaflet (карта), axios
+- Webpack 4, ts-loader
+- Тесты: Jest, Enzyme, react-test-renderer — **30 сьютов, 64 теста, 17 снапшотов**
 
-#### 1. Зарегистрируйтесь на Гитхабе
+## Что реализовано
 
-Если у вас ещё нет аккаунта на [github.com](https://github.com/join), скорее зарегистрируйтесь.
+- Шесть городов (Paris, Cologne, Brussels, Amsterdam, Hamburg, Dusseldorf), переключение города обновляет список и карту
+- Список предложений с сортировкой (popular / price / rating), карточки с рейтингом и закладками
+- Карта Leaflet: метки объявлений, подсветка при наведении на карточку
+- Страница объявления: галерея, удобства, рейтинг, блок отзывов, похожие предложения
+- Избранное (для авторизованных) и вход (демо-вход принимает любой email/пароль)
+- Приватный маршрут `/favorite` с редиректом на страницу входа
 
-#### 2. Создайте форк
+## Данные
 
-Откройте репозиторий и нажмите кнопку «Fork» в правом верхнем углу. Репозиторий из Академии будет скопирован в ваш аккаунт.
+Учебный backend `htmlacademy-react-3.appspot.com` больше не работает (503). Запросы приложения обслуживает локальный мок-адаптер [`src/mock-server.tsx`](src/mock-server.tsx): 18 объявлений, комментарии, избранное и демо-авторизация. Слой `src/api.tsx` и редьюсеры не менялись — адаптер подключается как обычный axios adapter.
 
-<img width="769" alt="Press 'Fork'" src="https://cloud.githubusercontent.com/assets/259739/20264045/a1ddbf40-aa7a-11e6-9a1a-724a1c0123c8.png">
-
-Получится вот так:
-
-<img width="769" alt="Forked" src="https://cloud.githubusercontent.com/assets/259739/20264122/f63219a6-aa7a-11e6-945a-89818fc7c014.png">
-
-#### 3. Клонируйте репозиторий на свой компьютер
-
-Будьте внимательны: нужно клонировать свой репозиторий (форк), а не репозиторий Академии. Также обратите внимание, что клонировать репозиторий нужно через SSH, а не через HTTPS. Нажмите зелёную кнопку в правой части экрана, чтобы скопировать SSH-адрес вашего репозитория:
-
-<img width="769" alt="SSH" src="https://cloud.githubusercontent.com/assets/259739/20264180/42704126-aa7b-11e6-9ab4-73372b812a53.png">
-
-Клонировать репозиторий можно так:
+## Структура
 
 ```
-git clone SSH-адрес_вашего_форка
+src/
+  api.tsx            axios-клист (мок-адаптер вместо API)
+  mock-server.tsx    данные и обработка запросов
+  reducer/           redux: data (объявления) + user (авторизация)
+  components/        main, offer-card, offer-card-details, offers-map, sign-in...
+  hocs/              withFilters, withForm, withHoverItem
+  utils/utils.tsx    адаптеры данных, помощники
+public/              index.html, css, img, fonts + bundle.js (сборка)
 ```
 
-Команда клонирует репозиторий на ваш компьютер и подготовит всё необходимое для старта работы.
+## Запуск
 
-#### 4. Начинайте обучение!
+Нужен Node 16 (инструменты 2020 года: webpack 4, jest 25).
 
----
+```bash
+npm install
+npm start      # dev-сервер на http://localhost:1337
+npm test       # eslint + jest
+npm run build  # production-сборка в public/
+```
 
-<a href="https://htmlacademy.ru/intensive/react"><img align="left" width="50" height="50" title="HTML Academy" src="https://up.htmlacademy.ru/static/img/intensive/react/logo-for-github.png"></a>
+## Деплой
 
-Репозиторий создан для обучения на профессиональном онлайн‑курсе «[JavaScript, уровень 3](https://htmlacademy.ru/intensive/react)» от [HTML Academy](https://htmlacademy.ru).
+При пуше в `master` GitHub Actions собирает проект и публикует `public/` на GitHub Pages ([`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)).
 
-[travis-image]: https://travis-ci.com/htmlacademy-react/479791-six-cities-3.svg?branch=master
-[travis-url]: https://travis-ci.com/htmlacademy-react/479791-six-cities-3
+## Учебный проект
+
+Курс «JavaScript, уровень 3 (React)», HTML Academy.
+Автор: [Роман Верещагин](https://github.com/Nothingvrs).

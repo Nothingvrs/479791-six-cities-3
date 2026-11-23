@@ -1,7 +1,9 @@
 import axios from 'axios';
+import {mockAdapter} from './mock-server';
 
+// Учебный backend htmlacademy-react-3.appspot.com больше не работает,
+// запросы обслуживает локальный мок-адаптер из mock-server.tsx.
 export const createApi = () => axios.create({
-  baseURL: `https://htmlacademy-react-3.appspot.com/six-cities`,
-  timeout: 5000,
-  withCredentials: true
+  adapter: mockAdapter,
+  timeout: 5000
 });

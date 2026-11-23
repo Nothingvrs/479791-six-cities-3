@@ -5,11 +5,11 @@ import {CardModel, CityModel} from '../../utils/utils';
 import {LayerGroup, Map} from "leaflet";
 
 const hoveredIcon = leaflet.icon({
-  iconUrl: `/img/pin-active.svg`,
+  iconUrl: `img/pin-active.svg`,
   iconSize: [30, 30]
 });
 const icon = leaflet.icon({
-  iconUrl: `/img/pin.svg`,
+  iconUrl: `img/pin.svg`,
   iconSize: [30, 30]
 });
 
@@ -41,8 +41,8 @@ class OffersMap extends PureComponent <OffersMapProps, {}> {
     this.map.setView(city, zoom);
 
     leaflet
-      .tileLayer(`https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png`, {
-        attribution: `&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>`
+      .tileLayer(`https://tile.openstreetmap.org/{z}/{x}/{y}.png`, {
+        attribution: `&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors`
       })
       .addTo(this.map);
     this.layerGroup = leaflet.layerGroup().addTo(this.map);
