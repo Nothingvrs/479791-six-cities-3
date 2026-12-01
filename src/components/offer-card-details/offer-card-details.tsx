@@ -211,7 +211,7 @@ const OfferCardDetail: React.FC<OfferCardDetailProps & RouteComponentProps<Match
                   >
                     <img
                       className="property__avatar user__avatar"
-                      src={`/${hostUser.img}`}
+                      src={hostUser.img}
                       width="74"
                       height="74"
                       alt="Host avatar"

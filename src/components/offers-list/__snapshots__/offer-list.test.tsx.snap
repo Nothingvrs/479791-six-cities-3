@@ -29,7 +29,7 @@ Array [
             "user": Object {
               "email": "laura@example.com",
               "id": 1,
-              "img": "/static/avatar/7.jpg",
+              "img": "static/avatar/7.jpg",
               "isPro": false,
               "name": "laura",
             },
@@ -42,7 +42,7 @@ Array [
             "user": Object {
               "email": "laura@example.com",
               "id": 1,
-              "img": "/static/avatar/7.jpg",
+              "img": "static/avatar/7.jpg",
               "isPro": false,
               "name": "laura",
             },
@@ -62,23 +62,23 @@ Array [
           "Dishwasher",
         ],
         "hostUser": Object {
-          "img": "/img/avatar-angelina.jpg",
+          "img": "img/avatar-angelina.jpg",
           "isPro": true,
           "name": "Angelina",
         },
         "id": 0,
         "imgs": Array [
-          "/img/apartment-01.jpg",
-          "/img/apartment-02.jpg",
-          "/img/apartment-03.jpg",
-          "/img/studio-01.jpg",
-          "/img/room.jpg",
+          "img/apartment-01.jpg",
+          "img/apartment-02.jpg",
+          "img/apartment-03.jpg",
+          "img/studio-01.jpg",
+          "img/room.jpg",
         ],
         "isInBookmark": true,
         "isPremium": true,
         "mark": 4,
         "name": "Beautiful & luxurious apartment at great location",
-        "previewImg": "/img/apartment-01.jpg",
+        "previewImg": "img/apartment-01.jpg",
         "price": 120,
         "reviews": 2,
         "type": "Apartment",
@@ -104,17 +104,27 @@ Array [
       <div
         className="cities__image-wrapper  place-card__image-wrapper"
       >
-        <a
-          href="#"
+        <Link
+          to="/offer/0"
         >
-          <img
-            alt="Place image"
-            className="place-card__image"
-            height="200"
-            src="/img/apartment-01.jpg"
-            width="260"
-          />
-        </a>
+          <LinkAnchor
+            href="/offer/0"
+            navigate={[Function]}
+          >
+            <a
+              href="/offer/0"
+              onClick={[Function]}
+            >
+              <img
+                alt="Place image"
+                className="place-card__image"
+                height="200"
+                src="img/apartment-01.jpg"
+                width="260"
+              />
+            </a>
+          </LinkAnchor>
+        </Link>
       </div>
       <div
         className=" place-card__info"
@@ -252,7 +262,7 @@ Array [
             "user": Object {
               "email": "laura@example.com",
               "id": 1,
-              "img": "/static/avatar/7.jpg",
+              "img": "static/avatar/7.jpg",
               "isPro": false,
               "name": "laura",
             },
@@ -273,24 +283,24 @@ Array [
           "Baby seat",
         ],
         "hostUser": Object {
-          "img": "/img/avatar-angelina.jpg",
+          "img": "img/avatar-angelina.jpg",
           "isPro": true,
           "name": "Natalia",
         },
         "id": 1,
         "imgs": Array [
-          "/img/room.jpg",
-          "/img/apartment-01.jpg",
-          "/img/apartment-02.jpg",
-          "/img/apartment-03.jpg",
-          "/img/studio-01.jpg",
-          "/img/room.jpg",
+          "img/room.jpg",
+          "img/apartment-01.jpg",
+          "img/apartment-02.jpg",
+          "img/apartment-03.jpg",
+          "img/studio-01.jpg",
+          "img/room.jpg",
         ],
         "isInBookmark": true,
         "isPremium": false,
         "mark": 0,
         "name": "Wood and stone place",
-        "previewImg": "/img/apartment-01.jpg",
+        "previewImg": "img/apartment-01.jpg",
         "price": 80,
         "reviews": 2,
         "type": "Private room",
@@ -309,17 +319,27 @@ Array [
       <div
         className="cities__image-wrapper  place-card__image-wrapper"
       >
-        <a
-          href="#"
+        <Link
+          to="/offer/1"
         >
-          <img
-            alt="Place image"
-            className="place-card__image"
-            height="200"
-            src="/img/apartment-01.jpg"
-            width="260"
-          />
-        </a>
+          <LinkAnchor
+            href="/offer/1"
+            navigate={[Function]}
+          >
+            <a
+              href="/offer/1"
+              onClick={[Function]}
+            >
+              <img
+                alt="Place image"
+                className="place-card__image"
+                height="200"
+                src="img/apartment-01.jpg"
+                width="260"
+              />
+            </a>
+          </LinkAnchor>
+        </Link>
       </div>
       <div
         className=" place-card__info"
@@ -457,7 +477,7 @@ Array [
             "user": Object {
               "email": "laura@example.com",
               "id": 1,
-              "img": "/static/avatar/7.jpg",
+              "img": "static/avatar/7.jpg",
               "isPro": false,
               "name": "laura",
             },
@@ -470,7 +490,7 @@ Array [
             "user": Object {
               "email": "laura@example.com",
               "id": 1,
-              "img": "/static/avatar/7.jpg",
+              "img": "static/avatar/7.jpg",
               "isPro": false,
               "name": "laura",
             },
@@ -493,24 +513,24 @@ Array [
           "Cabel TV",
         ],
         "hostUser": Object {
-          "img": "/img/avatar-angelina.jpg",
+          "img": "img/avatar-angelina.jpg",
           "isPro": true,
           "name": "Olga",
         },
         "id": 2,
         "imgs": Array [
-          "/img/apartment-02.jpg",
-          "/img/apartment-01.jpg",
-          "/img/apartment-02.jpg",
-          "/img/apartment-03.jpg",
-          "/img/studio-01.jpg",
-          "/img/room.jpg",
+          "img/apartment-02.jpg",
+          "img/apartment-01.jpg",
+          "img/apartment-02.jpg",
+          "img/apartment-03.jpg",
+          "img/studio-01.jpg",
+          "img/room.jpg",
         ],
         "isInBookmark": false,
         "isPremium": false,
         "mark": 4,
         "name": "Canal View Prinsengracht",
-        "previewImg": "/img/apartment-01.jpg",
+        "previewImg": "img/apartment-01.jpg",
         "price": 132,
         "reviews": 2,
         "type": "Apartment",
@@ -529,17 +549,27 @@ Array [
       <div
         className="cities__image-wrapper  place-card__image-wrapper"
       >
-        <a
-          href="#"
+        <Link
+          to="/offer/2"
         >
-          <img
-            alt="Place image"
-            className="place-card__image"
-            height="200"
-            src="/img/apartment-01.jpg"
-            width="260"
-          />
-        </a>
+          <LinkAnchor
+            href="/offer/2"
+            navigate={[Function]}
+          >
+            <a
+              href="/offer/2"
+              onClick={[Function]}
+            >
+              <img
+                alt="Place image"
+                className="place-card__image"
+                height="200"
+                src="img/apartment-01.jpg"
+                width="260"
+              />
+            </a>
+          </LinkAnchor>
+        </Link>
       </div>
       <div
         className=" place-card__info"
@@ -677,7 +707,7 @@ Array [
             "user": Object {
               "email": "laura@example.com",
               "id": 1,
-              "img": "/static/avatar/7.jpg",
+              "img": "static/avatar/7.jpg",
               "isPro": false,
               "name": "laura",
             },
@@ -690,7 +720,7 @@ Array [
             "user": Object {
               "email": "laura@example.com",
               "id": 1,
-              "img": "/static/avatar/7.jpg",
+              "img": "static/avatar/7.jpg",
               "isPro": false,
               "name": "laura",
             },
@@ -714,24 +744,24 @@ Array [
           "Cabel TV",
         ],
         "hostUser": Object {
-          "img": "/img/avatar-angelina.jpg",
+          "img": "img/avatar-angelina.jpg",
           "isPro": true,
           "name": "Natalia",
         },
         "id": 3,
         "imgs": Array [
-          "/img/apartment-03.jpg",
-          "/img/apartment-01.jpg",
-          "/img/apartment-02.jpg",
-          "/img/apartment-03.jpg",
-          "/img/studio-01.jpg",
-          "/img/room.jpg",
+          "img/apartment-03.jpg",
+          "img/apartment-01.jpg",
+          "img/apartment-02.jpg",
+          "img/apartment-03.jpg",
+          "img/studio-01.jpg",
+          "img/room.jpg",
         ],
         "isInBookmark": false,
         "isPremium": false,
         "mark": 5,
         "name": "Nice, cozy, warm big bed apartment",
-        "previewImg": "/img/apartment-01.jpg",
+        "previewImg": "img/apartment-01.jpg",
         "price": 180,
         "reviews": 2,
         "type": "Apartment",
@@ -750,17 +780,27 @@ Array [
       <div
         className="cities__image-wrapper  place-card__image-wrapper"
       >
-        <a
-          href="#"
+        <Link
+          to="/offer/3"
         >
-          <img
-            alt="Place image"
-            className="place-card__image"
-            height="200"
-            src="/img/apartment-01.jpg"
-            width="260"
-          />
-        </a>
+          <LinkAnchor
+            href="/offer/3"
+            navigate={[Function]}
+          >
+            <a
+              href="/offer/3"
+              onClick={[Function]}
+            >
+              <img
+                alt="Place image"
+                className="place-card__image"
+                height="200"
+                src="img/apartment-01.jpg"
+                width="260"
+              />
+            </a>
+          </LinkAnchor>
+        </Link>
       </div>
       <div
         className=" place-card__info"

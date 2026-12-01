@@ -73,7 +73,7 @@ export const offerAdapter = (offer) => {
     hostUser: {
       id: offer.host.id,
       name: offer.host.name,
-      img: offer.host.avatar_url,
+      img: (offer.host.avatar_url || ``).replace(/^\//, ``),
       isPro: offer.host.is_pro
     },
     addressCoords: [offer.location.latitude, offer.location.longitude],
@@ -93,7 +93,7 @@ export const userAdapter = (user) => ({
   id: user.id,
   email: user.email,
   name: user.name,
-  img: user.avatar_url,
+  img: (user.avatar_url || ``).replace(/^\//, ``),
   isPro: user.is_pro
 });
 

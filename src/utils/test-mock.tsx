@@ -8,7 +8,7 @@ export const userData = {
   id: 1,
   email: `laura@example.com`,
   name: `laura`,
-  img: `/static/avatar/7.jpg`,
+  img: `static/avatar/7.jpg`,
   isPro: false
 };
 export const mockCards: CardModel[] = [
@@ -16,13 +16,13 @@ export const mockCards: CardModel[] = [
     id: 0,
     name: `Beautiful & luxurious apartment at great location`,
     type: `Apartment`,
-    previewImg: `/img/apartment-01.jpg`,
+    previewImg: `img/apartment-01.jpg`,
     imgs: [
-      `/img/apartment-01.jpg`,
-      `/img/apartment-02.jpg`,
-      `/img/apartment-03.jpg`,
-      `/img/studio-01.jpg`,
-      `/img/room.jpg`
+      `img/apartment-01.jpg`,
+      `img/apartment-02.jpg`,
+      `img/apartment-03.jpg`,
+      `img/studio-01.jpg`,
+      `img/room.jpg`
     ],
     price: 120,
     isInBookmark: true,
@@ -47,7 +47,7 @@ export const mockCards: CardModel[] = [
     avgMark: 4.5,
     hostUser: {
       name: `Angelina`,
-      img: `/img/avatar-angelina.jpg`,
+      img: `img/avatar-angelina.jpg`,
       isPro: true
     },
     addressCoords: [52.3909553943508, 4.85309666406198],
@@ -80,14 +80,14 @@ export const mockCards: CardModel[] = [
     id: 1,
     name: `Wood and stone place`,
     type: `Private room`,
-    previewImg: `/img/apartment-01.jpg`,
+    previewImg: `img/apartment-01.jpg`,
     imgs: [
-      `/img/room.jpg`,
-      `/img/apartment-01.jpg`,
-      `/img/apartment-02.jpg`,
-      `/img/apartment-03.jpg`,
-      `/img/studio-01.jpg`,
-      `/img/room.jpg`
+      `img/room.jpg`,
+      `img/apartment-01.jpg`,
+      `img/apartment-02.jpg`,
+      `img/apartment-03.jpg`,
+      `img/studio-01.jpg`,
+      `img/room.jpg`
     ],
     price: 80,
     isInBookmark: true,
@@ -113,7 +113,7 @@ export const mockCards: CardModel[] = [
     avgMark: 4.5,
     hostUser: {
       name: `Natalia`,
-      img: `/img/avatar-angelina.jpg`,
+      img: `img/avatar-angelina.jpg`,
       isPro: true
     },
     addressCoords: [52.369553943508, 4.85309666406198],
@@ -139,14 +139,14 @@ export const mockCards: CardModel[] = [
     id: 2,
     name: `Canal View Prinsengracht`,
     type: `Apartment`,
-    previewImg: `/img/apartment-01.jpg`,
+    previewImg: `img/apartment-01.jpg`,
     imgs: [
-      `/img/apartment-02.jpg`,
-      `/img/apartment-01.jpg`,
-      `/img/apartment-02.jpg`,
-      `/img/apartment-03.jpg`,
-      `/img/studio-01.jpg`,
-      `/img/room.jpg`
+      `img/apartment-02.jpg`,
+      `img/apartment-01.jpg`,
+      `img/apartment-02.jpg`,
+      `img/apartment-03.jpg`,
+      `img/studio-01.jpg`,
+      `img/room.jpg`
     ],
     price: 132,
     isInBookmark: false,
@@ -174,7 +174,7 @@ export const mockCards: CardModel[] = [
     avgMark: 4.5,
     hostUser: {
       name: `Olga`,
-      img: `/img/avatar-angelina.jpg`,
+      img: `img/avatar-angelina.jpg`,
       isPro: true
     },
     addressCoords: [52.3909553943508, 4.929309666406198],
@@ -207,14 +207,14 @@ export const mockCards: CardModel[] = [
     id: 3,
     name: `Nice, cozy, warm big bed apartment`,
     type: `Apartment`,
-    previewImg: `/img/apartment-01.jpg`,
+    previewImg: `img/apartment-01.jpg`,
     imgs: [
-      `/img/apartment-03.jpg`,
-      `/img/apartment-01.jpg`,
-      `/img/apartment-02.jpg`,
-      `/img/apartment-03.jpg`,
-      `/img/studio-01.jpg`,
-      `/img/room.jpg`
+      `img/apartment-03.jpg`,
+      `img/apartment-01.jpg`,
+      `img/apartment-02.jpg`,
+      `img/apartment-03.jpg`,
+      `img/studio-01.jpg`,
+      `img/room.jpg`
     ],
     price: 180,
     isInBookmark: false,
@@ -243,7 +243,7 @@ export const mockCards: CardModel[] = [
     avgMark: 4.5,
     hostUser: {
       name: `Natalia`,
-      img: `/img/avatar-angelina.jpg`,
+      img: `img/avatar-angelina.jpg`,
       isPro: true
     },
     addressCoords: [52.3809553943508, 4.939309666406198],
@@ -278,14 +278,14 @@ export const mockCardWithServerFormat = {
   id: 3,
   title: `Nice, cozy, warm big bed apartment`,
   type: `Apartment`,
-  preview_image: `/img/apartment-01.jpg`,
+  preview_image: `img/apartment-01.jpg`,
   images: [
-    `/img/apartment-03.jpg`,
-    `/img/apartment-01.jpg`,
-    `/img/apartment-02.jpg`,
-    `/img/apartment-03.jpg`,
-    `/img/studio-01.jpg`,
-    `/img/room.jpg`
+    `img/apartment-03.jpg`,
+    `img/apartment-01.jpg`,
+    `img/apartment-02.jpg`,
+    `img/apartment-03.jpg`,
+    `img/studio-01.jpg`,
+    `img/room.jpg`
   ],
   price: 180,
   /* eslint @typescript-eslint/camelcase: ["error", {properties: "never"}] */
@@ -312,7 +312,7 @@ export const mockCardWithServerFormat = {
   host: {
     id: 1,
     name: `Natalia`,
-    avatar_url: `/img/avatar-angelina.jpg`,
+    avatar_url: `img/avatar-angelina.jpg`,
     is_pro: true
   },
   city: {
@@ -363,14 +363,14 @@ export const adaptedMockData = {
   id: 3,
   name: `Nice, cozy, warm big bed apartment`,
   type: `Apartment`,
-  previewImg: `/img/apartment-01.jpg`,
+  previewImg: `img/apartment-01.jpg`,
   imgs: [
-    `/img/apartment-03.jpg`,
-    `/img/apartment-01.jpg`,
-    `/img/apartment-02.jpg`,
-    `/img/apartment-03.jpg`,
-    `/img/studio-01.jpg`,
-    `/img/room.jpg`
+    `img/apartment-03.jpg`,
+    `img/apartment-01.jpg`,
+    `img/apartment-02.jpg`,
+    `img/apartment-03.jpg`,
+    `img/studio-01.jpg`,
+    `img/room.jpg`
   ],
   price: 180,
   isInBookmark: false,
@@ -396,7 +396,7 @@ export const adaptedMockData = {
   hostUser: {
     id: 1,
     name: `Natalia`,
-    img: `/img/avatar-angelina.jpg`,
+    img: `img/avatar-angelina.jpg`,
     isPro: true
   },
   addressCoords: [52.3809553943508, 4.939309666406198],

@@ -49,7 +49,7 @@ const OfferCard: React.FC <OfferCardProps & RouteComponentProps> = (props) => {
           favorite ? `favorites__image-wrapper` : ``
         } place-card__image-wrapper`}
       >
-        <a href="#">
+        <Link to={`/offer/${id}`}>
           <img
             className="place-card__image"
             src={previewImg}
@@ -57,7 +57,7 @@ const OfferCard: React.FC <OfferCardProps & RouteComponentProps> = (props) => {
             height="200"
             alt="Place image"
           />
-        </a>
+        </Link>
       </div>
       <div className={`${favorite ? `favorites__card-info` : ``} place-card__info`}>
         <div className="place-card__price-wrapper">
